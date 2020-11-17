@@ -99,3 +99,6 @@ email address of his account. Ulno asks Ishaya to change it for him. Ishaya open
 8. Admin seeing transaction undo requests
 
 Ishaya is logged into the admin panel of the bank. He sees that Ulno has created an undo request for a transaction. He reads the description Ulno has given and decides to accept the request. The money has been refunded to Ulno and the transaction marked as "Undone".
+
+9. Admin seeing all transactions
+Ishaya is interested in seeing how his clients have used the bank. He enters the bank as an admin and clicks on "Show all transactions" button. There he can sort all the transactions by client, date or amount.

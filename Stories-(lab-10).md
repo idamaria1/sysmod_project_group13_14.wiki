@@ -2,7 +2,7 @@
 
 **A) Regular client:**
 1. User trying to log in
-* asd
+> asd
 
 2. User successfully registering for a new account.
 

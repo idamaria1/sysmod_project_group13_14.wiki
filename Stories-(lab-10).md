@@ -14,6 +14,7 @@ Ulno currently lives in Brazil and does not have an account in the bank. When ap
 Ulno has an account in the bank and is expecting a message from the bank. He wants to see his account details, so he can verify that his contact details are up-to-date and the bank can reach him through his email. He logs in on his account through the bank webpage and goes under the account details subpage and verifies that his email is indeed the one that he is actively using.
 
 4. User editing his contact details
+
 Ulno has recently purchased a new domain name ulno.net and he wants to switch his current contact email to ulno@ulno.net. He logs in on his account through the bank webpage and goes under account details subpage, from there he clicks on the "Modify details" button. He's presented with a view where he can change his email, address and phone number. He changes the necessary fields. After clicking submit he's notified that a verification email has been sent to his new email and to finish the change he has to follow a link from his inbox. He does that and now his email has been changed.
 
 5. User choosing the default currency.
@@ -94,4 +95,5 @@ Ishaya has a bank account with admin permissions. His friend Ulno wants to chang
 email address of his account. Ulno asks Ishaya to change it for him. Ishaya opens bank’s admin login page. He inserts the correct username and password. The system greets Ishaya of successful login. Ishaya clicks on the modify account button. The system shows Ishaya the basic account information with previously entered data (name, email, phone, address). Ishaya changes the email address from ulno@ulno.ulno to ulno.ulno@ulno. After clicking submit Ishaya sees an error message saying that the entered email is incorrect.
 
 8. Admin seeing transaction undo requests
+
 Ishaya is logged into the admin panel of the bank. He sees that Ulno has created an undo request for a transaction. He reads the description Ulno has given and decides to accept the request. The money has been refunded to Ulno and the transaction marked as "Undone".

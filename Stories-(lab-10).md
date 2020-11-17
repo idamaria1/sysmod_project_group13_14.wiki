@@ -30,6 +30,7 @@ It’s the end of the month and Ulno is wondering where all his money went. He l
 Ulno’s phone bill deadline has been reached and he has to pay it as soon as possible. However in his hurry he makes a mistake when putting the phone companies details in the transaction. Ulno wants to see that the recipient’s detail verification fails after clicking the confirm button so that he can correct the mistake without losing more time.
 
 8. User made a new transaction with faulty details.
+
 Ulno wanted to pay back his debt to Thomas. He entered all of Thomas' details, but accidentally wrote the account number wrong. Ulno didn't notice it before sending the transaction. A few days had passed and Thomas let Ulno know that he hadn't received any money from him yet. Ulno goes to look his transaction history and notices that he had inserted the wrong details and requests that the transaction should be reversed. Before sending the request to review he also writes the description of the situation that had happened.
 
 9. User trying to make a new transaction without having enough available funds.
@@ -53,6 +54,7 @@ Ulno is tired of having a bank account. He does not want to have digital money a
 Ulno has a bad memory. Because of that he can’t remember his bank password. He opens the bank's website. System asks him for credentials. Ulno inserts username and password. The system tries to verify credentials but fails. The message about the wrong password is shown to Ulno. 
 
 14. User selects a transaction amount and creates a transaction code/string.
+
 Ishaya and Ulno met at the local bar for lunch. Both of their bills were 4€, since Ulno didn’t have his bank card with him, Ishaya decided to pay for the meal. Ulno didn’t want to be in debt so he wanted to pay the money back as soon as possible. He had some money in his bank account, but there was a problem - he didn’t know Ishaya’s bank details. Ishaya decided to create a code that Ulno could enter that would input all his details to Ulno.
 
 15. User enters a transaction code incorrectly and is shown an error.

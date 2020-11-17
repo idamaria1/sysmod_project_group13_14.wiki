@@ -4,6 +4,7 @@
 1. User successfully registering for a new account.
 
 Ulno currently lives in Brazil and does not have an account in the bank. He wants to apply for an account from the bank website, so he can become a client without physically visiting the office in Estonia due to the pandemic situation. Ulno visits the bank webpage and follows the instructions there. After everything has been filled out and submitted he's notified that his application has been sent to the bank representatives for review and he will be notified of any changes in his account via email.
+2. asd
 
 2. User trying to register for a new account but the verification failing.
 

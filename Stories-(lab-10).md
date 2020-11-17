@@ -2,7 +2,8 @@
 
 **A) Regular client:**
 1. User trying to log in
-> asd
+
+Einar created the bank account for this bank when he was 20. He now remembered that he had created the account and wants to see whether it still exists. On the front page he sees the space for logging in. He uses his username and his obviously correct password to log in to the bank. He now sees the main page.
 
 2. User successfully registering for a new account.
 
